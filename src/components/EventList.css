@@ -1,0 +1,12 @@
+.events-section {
+  padding: 5rem 0;
+  position: relative;
+  z-index: 10;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
